@@ -58,7 +58,7 @@ export function UserList() {
     try {
       await userService.delete(id);
       await loadUsers();
-    } catch (err) {
+    } catch {
       setError('Failed to delete user');
     }
   };

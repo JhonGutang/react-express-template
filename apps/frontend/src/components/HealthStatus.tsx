@@ -23,8 +23,15 @@ export const HealthStatus = () => {
       const response = await api.get('/health');
       setHealth({ ...response.data, status: 'up' });
       setError(null);
-    } catch (err: any) {
-      setHealth({ ...err.response?.data, status: 'down' });
+    } catch (err: unknown) {
+      let errorData = {};
+      if (err && typeof err === 'object' && 'response' in err) {
+        const response = (err as { response: { data?: unknown } }).response;
+        if (response.data && typeof response.data === 'object') {
+          errorData = response.data;
+        }
+      }
+      setHealth({ ...errorData, status: 'down' } as HealthInfo);
       setError('System degraded or unreachable');
     } finally {
       setLoading(false);

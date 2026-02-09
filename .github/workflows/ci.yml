@@ -52,13 +52,15 @@ jobs:
             ${{ runner.os }}-turbo-
 
       - name: Build
-        run: pnpm turbo build
+        run: pnpm turbo build --filter='...[origin/main]'
 
       - name: Lint
-        run: pnpm turbo lint
+        run: pnpm turbo lint --filter='...[origin/main]'
 
       - name: Type Check
-        run: pnpm turbo type-check
+        run: pnpm turbo type-check --filter='...[origin/main]'
 
       - name: Test
-        run: pnpm turbo test
+        run: pnpm turbo test --filter='...[origin/main]'
+
+

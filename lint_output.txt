@@ -1,0 +1,42 @@
+
+> react-express-template@1.0.0 lint C:\Users\jhonb\Documents\Websites\templates\react-express
+> turbo lint "-F" "frontend"
+
+• turbo 2.8.3
+• Packages in scope: frontend
+• Running lint in 1 packages
+• Remote caching disabled
+frontend:lint: cache miss, executing d08df467fd2fb174
+frontend:lint: 
+frontend:lint: > frontend@1.0.0 lint C:\Users\jhonb\Documents\Websites\templates\react-express\apps\frontend
+frontend:lint: > eslint . --report-unused-disable-directives --max-warnings 0
+frontend:lint: 
+frontend:lint: 
+frontend:lint: C:\Users\jhonb\Documents\Websites\templates\react-express\apps\frontend\src\components\HealthStatus.tsx
+frontend:lint:   26:19  error  Unexpected any. Specify a different type  @typescript-eslint/no-explicit-any
+frontend:lint: 
+frontend:lint: C:\Users\jhonb\Documents\Websites\templates\react-express\apps\frontend\src\components\UserList.tsx
+frontend:lint:   61:14  error  'err' is defined but never used  @typescript-eslint/no-unused-vars
+frontend:lint: 
+frontend:lint: C:\Users\jhonb\Documents\Websites\templates\react-express\apps\frontend\src\components\ui\badge.tsx
+frontend:lint:   35:17  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+frontend:lint: 
+frontend:lint: C:\Users\jhonb\Documents\Websites\templates\react-express\apps\frontend\src\components\ui\button.tsx
+frontend:lint:   56:18  warning  Fast refresh only works when a file only exports components. Use a new file to share constants or functions between components  react-refresh/only-export-components
+frontend:lint: 
+frontend:lint: C:\Users\jhonb\Documents\Websites\templates\react-express\apps\frontend\src\components\ui\input.tsx
+frontend:lint:   5:18  error  An interface declaring no members is equivalent to its supertype  @typescript-eslint/no-empty-object-type
+frontend:lint: 
+frontend:lint: ✖ 5 problems (3 errors, 2 warnings)
+frontend:lint: 
+frontend:lint:  ELIFECYCLE  Command failed with exit code 1.
+frontend:lint: ERROR: command finished with error: command (C:\Users\jhonb\Documents\Websites\templates\react-express\apps\frontend) C:\Users\jhonb\AppData\Local\pnpm\.tools\pnpm\8.15.0\bin\pnpm.CMD run lint exited (1)
+frontend#lint: command (C:\Users\jhonb\Documents\Websites\templates\react-express\apps\frontend) C:\Users\jhonb\AppData\Local\pnpm\.tools\pnpm\8.15.0\bin\pnpm.CMD run lint exited (1)
+
+ Tasks:    0 successful, 1 total
+Cached:    0 cached, 1 total
+  Time:    2.403s 
+Failed:    frontend#lint
+
+ ERROR  run failed: command  exited (1)
+ ELIFECYCLE  Command failed with exit code 1.
